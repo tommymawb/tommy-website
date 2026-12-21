@@ -10,69 +10,126 @@
 <body>
 <div class="page">
 
-  <header>
-    <h1>Tommy Mawby</h1>
-    <p class="tag">Finance &amp; Economics, Ohio State '27. Joining AlixPartners in August.</p>
-    <p class="links">
-      <a href="mailto:mawby.8@osu.edu">Email</a>
-      <a href="https://www.linkedin.com/in/tommymawby">LinkedIn</a>
-      <a href="https://github.com/tommymawb">GitHub</a>
-      <a href="resume.pdf">Resume</a>
-    </p>
+  <!-- ===== HEADER ===== -->
+  <header class="hero">
+    <div class="intro">
+      <h1>Tommy Mawby</h1>
+      <p class="tag">Finance &amp; Economics, Ohio State '27.<br>Joining AlixPartners in August.</p>
+      <p class="links">
+        <a href="mailto:mawby.8@osu.edu">Email</a>
+        <a href="https://www.linkedin.com/in/tommymawby">LinkedIn</a>
+        <a href="https://github.com/tommymawb">GitHub</a>
+        <a href="https://www.youtube.com/@tommymawby5703">YouTube</a>
+        <a href="resume.pdf">Resume</a>
+      </p>
+    </div>
+    <img class="photo" src="photo.jpg" alt="Tommy giving a thumbs up on a mountain trail" width="540" height="604">
   </header>
 
+  <!-- ===== MENU =====
+       Add one link per section. The href must match the section's id. -->
   <nav class="jump">
-    <a href="#work">01 Work</a>
-    <a href="#projects">02 Projects</a>
-    <a href="#other">03 Other</a>
+    <a href="#work">Work and Involvement</a>
+    <a href="#projects">Projects</a>
+    <a href="#other">Skills and Other</a>
   </nav>
 
+  <!-- ===== SECTIONS =====
+       Numbers (01, 02, ...) are added automatically, in the order the sections appear.
+       To add a section, copy any <section> block below, change the id and heading,
+       and add a matching link in the menu above. -->
+
   <section id="work">
-    <h2><span>01</span>Work</h2>
+    <h2>Work and Involvement</h2>
+    <!-- Expandable row: copy a whole <details> block to add another -->
     <details>
       <summary>AlixPartners <em>2027</em></summary>
-      <p>Corporate Strategy &amp; Transformation Analyst, Chicago.</p>
+      <p>Corporate Strategy &amp; Transformation Analyst</p>
     </details>
     <details>
       <summary>Capital One <em>2026</em></summary>
-      <p>Business Analyst Intern, FS Strategy. Sorted $9B+ of auto loans into 9 pricing tiers.</p>
+      <p>Business Analyst Intern, FS Strategy. Sorted $9B+ of auto loans into 9 pricing tiers</p>
     </details>
     <details>
       <summary>Fisher College of Business <em>2024&ndash;now</em></summary>
-      <p>Teaching Assistant, Advanced Business Statistics.</p>
+      <p>Teaching Assistant, Advanced Business Statistics</p>
     </details>
     <details>
       <summary>Buckeye Undergraduate Consulting Club <em>2025&ndash;now</em></summary>
-      <p>Consultant and Project Lead.</p>
+      <p>Consultant and Project Lead</p>
     </details>
     <details>
-      <summary>Student-Alumni Council <em>2025&ndash;26</em></summary>
-      <p>Chief of Staff.</p>
+      <summary>Student-Alumni Council <em>2023&ndash;now</em></summary>
+      <p>Professional Development Program Coordinator (current)</p>
+      <p>Chief of Staff, 2025&ndash;26</p>
+      <p>New Member Retreat Program Coordinator, 2023&ndash;24</p>
+    </details>
+    <details>
+      <summary>Levi Strauss &amp; Co. <em>2021&ndash;25</em></summary>
+      <p>Key Holder</p>
     </details>
   </section>
 
   <section id="projects">
-    <h2><span>02</span>Projects</h2>
+    <h2>Projects</h2>
     <div class="cards">
-      <a class="card" href="#"><strong>MLB Outcomes Model</strong><small>Python, dashboard</small></a>
-      <a class="card" href="#"><strong>Moneyball video</strong><small>YouTube</small></a>
-      <a class="card" href="#"><strong>EY Case Competition</strong><small>2nd place</small></a>
-      <a class="card" href="#"><strong>Rickenbacker Case Competition</strong><small>3rd place</small></a>
+      <!-- Card: copy a whole <a class="card"> block to add another -->
+      <a class="card" href="#">
+        <strong>MLB Outcomes Model</strong>
+        <small>Python, dashboard</small>
+      </a>
+      <a class="card" href="https://www.youtube.com/@tommymawby5703">
+        <strong>Moneyball video</strong>
+        <small>Coming soon on YouTube</small>
+      </a>
+      <a class="card" href="https://github.com/tommymawb/wsj-edition">
+        <strong>WSJ Print Edition Opener</strong>
+        <small>Python, opens the paper every morning</small>
+      </a>
     </div>
   </section>
 
   <section id="other">
-    <h2><span>03</span>Other</h2>
-    <div class="other">
-      <ul>
-        <li>Cleveland Guardians</li>
-        <li>Baseball analytics</li>
-        <li>Reading</li>
-      </ul>
-      <figure>
-        <div class="portrait">self-portrait<br>coming soon</div>
-      </figure>
+    <h2>Skills and Other</h2>
+    <h3 class="first">Skills</h3>
+    <!-- Skill chip: copy a whole <details> block to add another. Click a chip to open its note. -->
+    <div class="chips">
+      <details class="chip">
+        <summary>Python</summary>
+        <p>MLB Outcomes Model and the WSJ Print Edition Opener</p>
+      </details>
+      <details class="chip">
+        <summary>SQL (Snowflake)</summary>
+        <p>Auto loan pricing analysis at Capital One</p>
+      </details>
+      <details class="chip">
+        <summary>Excel</summary>
+        <p>Details coming soon</p>
+      </details>
+      <details class="chip">
+        <summary>PowerPoint</summary>
+        <p>Details coming soon</p>
+      </details>
+      <details class="chip">
+        <summary>R/RStudio</summary>
+        <p>Details coming soon</p>
+      </details>
+      <details class="chip">
+        <summary>Claude Code</summary>
+        <p>Details coming soon</p>
+      </details>
+      <details class="chip">
+        <summary>Video Editing</summary>
+        <p>The Moneyball video</p>
+      </details>
     </div>
+    <h3>Interests</h3>
+    <ul class="plain">
+      <li>Cleveland Guardians</li>
+      <li>Baseball analytics</li>
+      <li>Political geography</li>
+      <li>Reading</li>
+    </ul>
   </section>
 
   <footer>Ohio State, B.S. Business Administration, 2027</footer>
