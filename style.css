@@ -77,18 +77,13 @@ details p { margin: 8px 0 2px; color: var(--muted); font-size: .95rem; }
 h3.first { margin-top: 0; }
 h3 { font-style: italic; font-weight: normal; font-size: 1rem; color: var(--muted); margin: 24px 0 10px; }
 
-/* Skill chips (click to open) */
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { border: 1px solid var(--line); border-radius: 6px; padding: 0; }
-.chip summary {
-  cursor: pointer; list-style: none; display: block;
-  padding: 6px 14px; font-size: .95rem; justify-content: initial;
+/* Boxes: skills, involvement, interests */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.chip {
+  display: block; padding: 6px 14px; font-size: .95rem;
+  border: 1px solid var(--line); border-radius: 6px; color: var(--text); text-decoration: none;
 }
-.chip:hover, .chip[open] { border-color: var(--accent); }
-.chip[open] { flex-basis: 100%; }
-.chip p { margin: 0; padding: 0 14px 10px; color: var(--muted); font-size: .9rem; }
-
-footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
+a.chip:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ---------- Phones ---------- */
 @media (max-width: 560px) {
