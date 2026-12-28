@@ -74,6 +74,9 @@ h2.light { font-weight: normal; }
 .facts dt { color: var(--muted); font-style: italic; }
 .facts dd { margin: 0; }
 
+.not-me { margin: 0; padding: 0; list-style: none; }
+.not-me li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+
 /* Subheadings: bold italic with a rule underneath, after P.J. Healy's "Other Stuff" page */
 h3 {
   font-style: italic; font-weight: bold; font-size: 1rem; margin: 24px 0 10px;
