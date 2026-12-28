@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tommy Mawby: Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ===== MENU: keep the same on index.html, work.html, profile.html and other.html ===== -->
+  <nav class="jump">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="profile.html" aria-current="page">Profile</a>
+    <a href="other.html">Other</a>
+  </nav>
+
+  <section id="profile">
+    <h2>Profile</h2>
+    <p class="hint">Click for more details.</p>
+
+    <h3 class="first">Skills</h3>
+    <!-- To add a box: copy one <li> line. Plain boxes use <li class="chip">; link boxes use <a class="chip"> -->
+    <ul class="chips">
+      <li class="chip"><img src="logos/python.png" alt="">Python</li>
+      <li class="chip"><img src="logos/snowflake.png" alt="">SQL (Snowflake)</li>
+      <li class="chip"><img src="logos/excel.svg" alt="">Excel</li>
+      <li class="chip"><img src="logos/powerpoint.svg" alt="">PowerPoint</li>
+      <li class="chip"><img src="logos/r.png" alt="">R/RStudio</li>
+      <li class="chip"><img src="logos/claude.png" alt="">Claude Code</li>
+      <li><a class="chip" href="https://www.youtube.com/watch?v=cydeAozqApU" target="_blank" rel="noopener"><img src="logos/premiere.svg" alt="">Video Editing (Adobe Premiere)</a></li>
+    </ul>
+
+    <h3>Involvement</h3>
+    <ul class="chips">
+      <li><a class="chip" href="https://buccosu.com" target="_blank" rel="noopener"><img src="logos/bucc.png" alt="">Buckeye Undergraduate Consulting Club</a></li>
+      <li><a class="chip" href="https://ohiostatesac.com" target="_blank" rel="noopener"><img src="logos/sac.png" alt="">Student-Alumni Council</a></li>
+    </ul>
+
+    <h3>Interests</h3>
+    <ul class="chips">
+      <li><button class="chip" popovertarget="guardians-photo"><img src="logos/guardians.svg" alt="">Cleveland Guardians</button></li>
+      <li><button class="chip" popovertarget="browns-photo"><img src="logos/browns.png" alt="">Cleveland Browns</button></li>
+      <li><a class="chip" href="https://baseballsavant.mlb.com/savant-player/gavin-williams-668909" target="_blank" rel="noopener"><img src="logos/savant.png" alt="">Baseball Analytics</a></li>
+      <li class="chip"><img src="logos/globe.svg" alt="">Political Geography</li>
+      <li><a class="chip" href="https://www.goodreads.com/user/show/192010062-tommy-mawby" target="_blank" rel="noopener"><img src="logos/goodreads.png" alt="">Reading</a></li>
+    </ul>
+  </section>
+
+  <div class="popup" id="guardians-photo" popover>
+    <button popovertarget="guardians-photo" popovertargetaction="hide">Close</button>
+    <img src="photos/guardians.jpg" alt="At a Cleveland Guardians game, standing by the field">
+    <p>Me (left center) with current Guardians pitcher Gavin Williams and members of my family.</p>
+  </div>
+
+  <div class="popup" id="browns-photo" popover>
+    <button popovertarget="browns-photo" popovertargetaction="hide">Close</button>
+    <img src="photos/browns.jpg" alt="Me with Myles Garrett in a restaurant">
+    <p>A 2024 photo of me with former Browns defensive end Myles Garrett.</p>
+  </div>
+</div>
+</body>
+</html>

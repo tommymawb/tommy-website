@@ -11,8 +11,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 20px/1.5 "Times New Roman", Times, serif;
-  counter-reset: section;               /* powers the automatic 01, 02, 03 */
+  font: 17px/1.5 "Times New Roman", Times, serif;
 }
 .page { max-width: 680px; margin: 0 auto; padding: 0 24px 64px; }
 a { color: var(--accent); }
@@ -20,7 +19,7 @@ a { color: var(--accent); }
 /* ---------- Header ---------- */
 .hero {
   display: flex; align-items: center; justify-content: space-between; gap: 32px;
-  padding: 64px 0 32px;
+  padding: 48px 0 32px;
 }
 h1 { font-weight: normal; font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1.05; margin: 0; }
 .tag { color: var(--muted); font-style: italic; margin: 10px 0 18px; }
@@ -38,44 +37,48 @@ h1 { font-weight: normal; font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1.
 }
 .jump a { color: var(--muted); text-decoration: none; }
 .jump a:hover { color: var(--accent); }
+.jump a[aria-current="page"] { color: var(--accent); }
+
+/* ---------- Home overview ---------- */
+.about { padding-top: 24px; border-top: 1px solid var(--line); }
 
 /* ---------- Sections ---------- */
-section { padding-top: 48px; scroll-margin-top: 48px; }
+section { padding-top: 40px; }
+#profile h3.first { margin-top: 20px; }
 h2 {
-  counter-increment: section;
-  font-style: italic; font-size: 1.15rem; margin: 0 0 14px;
-  padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  font-style: italic; font-size: 2rem; line-height: 1.2; margin: 0 0 8px;
+  padding-bottom: 12px; border-bottom: 2px solid var(--accent);
 }
-h2::before {
-  content: counter(section, decimal-leading-zero);
-  color: var(--accent); font-style: normal; font-weight: normal;
-  font-size: .9rem; margin-right: .8em;
-}
+h2.light { font-weight: normal; }
 
-/* Expandable rows */
-details { border-bottom: 1px solid var(--line); padding: 10px 0; }
-summary {
-  cursor: pointer; list-style: none;
-  display: flex; justify-content: space-between; gap: 12px;
-}
-summary::-webkit-details-marker { display: none; }
-summary:hover { color: var(--accent); }
-summary em { color: var(--muted); font-size: .9rem; white-space: nowrap; }
-details p { margin: 8px 0 2px; color: var(--muted); font-size: .95rem; }
+.hint { margin: 0 0 8px; color: var(--muted); font-style: italic; font-size: .9rem; }
 
-/* Project cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
-.card {
-  display: flex; flex-direction: column; gap: 2px; padding: 14px 16px;
-  border: 1px solid var(--line); color: var(--text); text-decoration: none;
-}
-.card:hover { border-color: var(--accent); }
-.card small { color: var(--muted); }
+/* Work entries: click a row to open its description */
+.job { border-bottom: 1px solid var(--line); }
+.job summary { display: flex; align-items: center; gap: 16px; padding: 18px 0; cursor: pointer; list-style: none; }
+.job summary::-webkit-details-marker { display: none; }
+.job summary::after { content: "+"; color: var(--muted); font-size: 1.4rem; width: 1ch; text-align: center; }
+.job[open] summary::after { content: "\2212"; }
+.job summary:hover strong, .job summary:hover::after { color: var(--accent); }
+.job img { border-radius: 8px; background: #fff; padding: 4px; object-fit: contain; flex-shrink: 0; }
+.job-title { flex: 1; display: flex; flex-direction: column; }
+.job strong { font-size: 1.2rem; }
+.job .role { color: var(--accent); font-style: italic; }
+.job .city { color: var(--muted); font-size: .9rem; }
+.job .when { color: var(--muted); font-style: italic; font-size: .95rem; text-align: right; }
+.job p { margin: 0; padding: 0 0 18px 60px; color: var(--muted); }
 
-/* Simple lists */
-.plain { margin: 0 0 16px; padding-left: 1.1em; }
-h3.first { margin-top: 0; }
-h3 { font-style: italic; font-weight: normal; font-size: 1rem; color: var(--muted); margin: 24px 0 10px; }
+/* Favorites list */
+.facts { margin: 0; }
+.facts div { display: grid; grid-template-columns: 8em 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); font-style: italic; }
+.facts dd { margin: 0; }
+
+/* Subheadings: bold italic with a rule underneath, after P.J. Healy's "Other Stuff" page */
+h3 {
+  font-style: italic; font-weight: bold; font-size: 1rem; margin: 24px 0 10px;
+  padding-bottom: 4px; border-bottom: 1px solid var(--line);
+}
 
 /* Boxes: skills, involvement, interests */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
@@ -83,11 +86,26 @@ h3 { font-style: italic; font-weight: normal; font-size: 1rem; color: var(--mute
   display: block; padding: 6px 14px; font-size: .95rem;
   border: 1px solid var(--line); border-radius: 6px; color: var(--text); text-decoration: none;
 }
+.chip { display: flex; align-items: center; gap: 8px; }
+.chip img { width: 20px; height: 20px; object-fit: contain; background: #fff; border-radius: 4px; padding: 2px; }
 a.chip:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------- Photo pop-ups ---------- */
+button.chip { font-family: inherit; line-height: inherit; background: none; cursor: pointer; }
+button.chip:hover { border-color: var(--accent); color: var(--accent); }
+.popup { padding: 12px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; text-align: right; }
+.popup::backdrop { background: rgba(0, 0, 0, .8); }
+.popup img { display: block; max-width: 85vw; max-height: 72vh; }
+.popup p { margin: 10px auto 0; max-width: 34em; width: min-content; min-width: 100%; text-align: center; font-style: italic; color: var(--muted); }
+.popup button { font: inherit; margin-bottom: 8px; background: none; border: 0; color: var(--muted); cursor: pointer; }
 
 /* ---------- Phones ---------- */
 @media (max-width: 560px) {
-  body { font-size: 18px; }
+  body { font-size: 16px; }
   .hero { flex-direction: column-reverse; align-items: flex-start; padding-top: 40px; gap: 24px; }
   .photo { width: 100%; max-width: 320px; }
+  .job summary { gap: 10px; }
+  .job .when { font-size: .8rem; max-width: 6em; }
+  .job[open] p { padding-left: 0; }
+  .facts div { grid-template-columns: 1fr; gap: 2px; }
 }

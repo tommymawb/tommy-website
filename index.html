@@ -3,12 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tommy Mawby</title>
+  <title>Tommy Mawby: Home</title>
   <meta name="description" content="Tommy Mawby. Finance and Economics at Ohio State. Incoming analyst at AlixPartners.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="page">
+
+  <!-- ===== MENU: keep the same on index.html, work.html, profile.html and other.html ===== -->
+  <nav class="jump">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="work.html">Work</a>
+    <a href="profile.html">Profile</a>
+    <a href="other.html">Other</a>
+  </nav>
 
   <!-- ===== HEADER ===== -->
   <header class="hero">
@@ -26,64 +34,11 @@
     <img class="photo" src="photo.jpg" alt="Tommy giving a thumbs up on a mountain trail" width="540" height="604">
   </header>
 
-  <!-- ===== MENU =====
-       Add one link per section. The href must match the section's id. -->
-  <nav class="jump">
-    <a href="#work">Work</a>
-    <a href="#other">Other</a>
-  </nav>
-
-  <!-- ===== SECTIONS =====
-       Numbers (01, 02, ...) are added automatically, in the order the sections appear.
-       To add a section, copy any <section> block below, change the id and heading,
-       and add a matching link in the menu above. -->
-
-  <section id="work">
-    <h2>Work</h2>
-    <!-- Expandable row: copy a whole <details> block to add another -->
-    <details>
-      <summary>AlixPartners <em>2027</em></summary>
-      <p>Corporate Strategy &amp; Transformation Analyst</p>
-    </details>
-    <details>
-      <summary>Capital One <em>2026</em></summary>
-      <p>Business Analyst Intern, FS Strategy. Sorted $9B+ of auto loans into 9 pricing tiers</p>
-    </details>
-    <details>
-      <summary>Fisher College of Business <em>2024&ndash;now</em></summary>
-      <p>Teaching Assistant, Advanced Business Statistics</p>
-    </details>
-  </section>
-
-  <section id="other">
-    <h2>Other</h2>
-
-    <h3 class="first">Skills</h3>
-    <!-- To add a box: copy one <li> line. Plain boxes use <li class="chip">; link boxes use <a class="chip"> -->
-    <ul class="chips">
-      <li class="chip">Python</li>
-      <li class="chip">SQL (Snowflake)</li>
-      <li class="chip">Excel</li>
-      <li class="chip">PowerPoint</li>
-      <li class="chip">R/RStudio</li>
-      <li class="chip">Claude Code</li>
-      <li class="chip">Video Editing</li>
-    </ul>
-
-    <h3>Involvement</h3>
-    <ul class="chips">
-      <li><a class="chip" href="https://buccosu.com" target="_blank" rel="noopener">Buckeye Undergraduate Consulting Club</a></li>
-      <li><a class="chip" href="https://ohiostatesac.com" target="_blank" rel="noopener">Student-Alumni Council</a></li>
-    </ul>
-
-    <h3>Interests</h3>
-    <ul class="chips">
-      <li class="chip">Cleveland Guardians</li>
-      <li class="chip">Baseball Analytics</li>
-      <li class="chip">Political Geography</li>
-      <li class="chip">Reading</li>
-    </ul>
-  </section>
+  <main class="about">
+    <p>I'm from Cleveland, and I'm a <a href="https://www.instagram.com/naiilsbymeg/" target="_blank" rel="noopener">twin</a>. I'm a senior at Ohio State studying finance, economics and statistics, and I graduate in May 2027.</p>
+    <p>Last summer I interned at Capital One, where I worked on how to price car loans. At school, I'm a teaching assistant for a statistics class, work on projects for a student consulting club and previously served as Chief of Staff for the Student-Alumni Council. After graduation, I'm moving to Chicago to work at AlixPartners, a consulting firm.</p>
+    <p>In my free time, I follow Cleveland sports and enjoy working out, baseball stats, political maps and reading.</p>
+  </main>
 </div>
 </body>
 </html>
